@@ -1,0 +1,7 @@
+10
+20
+
+40
+50
+here we can guess that the value will be 30 so by the  interpolate()
+it can be used for linear data and it avoids the loss of data 
