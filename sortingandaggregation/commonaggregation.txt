@@ -1,0 +1,6 @@
+sum()
+mean()
+count()= non nan
+std()
+mean()
+max()
