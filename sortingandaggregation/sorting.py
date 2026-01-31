@@ -11,6 +11,6 @@ data = {
 df = pd.DataFrame(data)
 print(df)
 
-print("sorted age by descending order")
-df.sort_values(by="age", ascending=False ,inplace=True)
+print("sorted age by ascending order")
+df.sort_values(by="age", ascending=True ,inplace=True)
 print(df)

@@ -10,6 +10,6 @@ data = {
 df = pd.DataFrame(data)
 print(df)
 
-#increase salary by 5 percent
-df["salary"]=df["salary"]*1.05
+#increase salary by 10 percent
+df["salary"]=df["salary"]*1.10
 print(df)
